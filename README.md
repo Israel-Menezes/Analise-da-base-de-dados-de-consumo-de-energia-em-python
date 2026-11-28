@@ -10,7 +10,7 @@ A equipe escolheu a base de dados **Consumo de Energia de Órgãos Públicos Fed
 - **Fonte:** [Base de consumo de energia](https://repositorio.dados.gov.br/seges/consumo-energia/consumo-energia.csv)
 - **Data de acesso:** 25/11/2026
 
-A escolha ocorreu pela possibilidade de analisar o consumo de energia elétrica em instituições públicas, comparar valores observados com uma referência histórica e identificar padrões de redução ou aumento ao longo dos meses. Os dados podem apoiar o acompanhamento do consumo e apontar situações que mereçam investigação.
+A escolha ocorreu pela possibilidade de analisar dados reais dentro do contexto do Brasil sobre o consumo de energia elétrica em diferentes instituições públicas, compararando valores observados com uma referência histórica e identificar padrões de redução ou aumento ao longo dos meses. Os dados podem apoiar o acompanhamento do consumo e apontar situações que mereçam investigação.
 
 ## 2. As perguntas investigadas
 
@@ -98,7 +98,7 @@ Python facilitou a organização, limpeza, agrupamento e comparação dos dados.
 ### Divisão de responsabilidades
 
 - **Yan Souza Melo:** análise de dados e desenvolvimento do notebook Python.
-- **Israel de Menezes:** organização da pasta do projeto e dos dados no repositório.
+- **Israel de Menezes:** obtenção da base de dados e organização da pasta do projeto e dos dados no repositório.
 - **Wildney Luis Tavares Nunes Junior:** elaboração do README e documentação.
 
 O desafio contribuiu para praticar análise exploratória de dados, organização de projetos, colaboração em equipe e interpretação de resultados estatísticos.
