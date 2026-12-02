@@ -54,7 +54,7 @@ Foram selecionadas **61 instituições presentes nos oito meses**, totalizando 4
 
 ## 5. Estatística e visualizações
 
-Foram produzidos gráficos da evolução mensal da redução em relação à referência, quantidade de registros por mês, comparação de instituições e distribuição das diferenças entre referência e consumo observado no grupo completo.
+Com a biblioteca Matplotlib foram produzidos gráficos da evolução mensal da redução em relação à referência, quantidade de registros por mês, comparação de instituições e distribuição das diferenças entre referência e consumo observado no grupo completo.
 
 As visualizações mostram que as reduções predominam, mas o comportamento varia entre meses e instituições.
 
@@ -63,6 +63,7 @@ Março de 2022 se destacou por apresentar aumento agregado em relação à refer
 ## 6. Teste de hipótese
 
 **Objetivo:** verificar se, entre as 61 instituições com registros completos, o consumo observado médio por instituição foi menor que a referência histórica.
+Para isso, foi implementada a biblioteca SciPy.
 
 - **H₀ (hipótese nula):** a média de referência é igual à média do consumo observado (diferença média = 0).
 - **H₁ (hipótese alternativa):** a referência média é maior que o consumo observado (diferença média > 0).
