@@ -10,7 +10,7 @@ A equipe escolheu a base de dados **Consumo de Energia de Órgãos Públicos Fed
 - **Fonte:** [Base de consumo de energia](https://repositorio.dados.gov.br/seges/consumo-energia/consumo-energia.csv)
 - **Data de acesso:** 25/11/2026
 
-A escolha ocorreu pela possibilidade de analisar dados reais dentro do contexto do Brasil sobre o consumo de energia elétrica em diferentes instituições públicas, compararando valores observados com uma referência histórica e identificar padrões de redução ou aumento ao longo dos meses. Os dados podem apoiar o acompanhamento do consumo e apontar situações que mereçam investigação.
+A escolha ocorreu pela possibilidade de analisar dados reais dentro do contexto do Brasil sobre o consumo de energia elétrica em diferentes instituições públicas, comparando valores observados com uma referência histórica e identificar padrões de redução ou aumento ao longo dos meses. Os dados podem apoiar o acompanhamento do consumo e apontar situações que mereçam investigação.
 
 ## 2. As perguntas investigadas
 
